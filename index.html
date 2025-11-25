@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Program Popup JavaScript</title>
+</head>
+<body>
+
+<h2>Program Menghitung Umur</h2>
+
+<p id="hasil"></p>
+
+<script>
+  let nama = prompt("Masukkan nama kamu:");
+  let tahunLahir = prompt("Masukkan tahun lahir kamu:");
+
+  let tahunSekarang = 2025;
+  let umur = tahunSekarang - tahunLahir;
+
+  alert("Halo " + nama + ", umur kamu sekarang " + umur + " tahun.");
+
+  document.getElementById("hasil").innerHTML =
+    "Halo " + nama + ", umur kamu sekarang " + umur + " tahun.";
+</script>
+
+</body>
+</html>
